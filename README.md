@@ -1,7 +1,6 @@
 # Test projet n° 002
 
 Date : 28/11/2025 <br>
-Editeur : Laurent Reynaud
 
 ## Arborescence
 
